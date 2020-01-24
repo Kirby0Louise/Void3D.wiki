@@ -1,4 +1,4 @@
-Subclass to:  V3DObject
+Subclass to:  [V3DObject](https://github.com/Kirby0Louise/Void3D/wiki/V3DObject)
 
 Superclass to:  None
 
